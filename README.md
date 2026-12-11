@@ -6,7 +6,7 @@
   <img src="./assets/banner.svg" alt="serenmoon — 柠夏，学生，折腾电脑与二次元" width="100%">
 </picture>
 
-[![博客](https://img.shields.io/badge/%E5%8D%9A%E5%AE%A2-bbzv.de5.net-a2557a?style=flat-square&labelColor=1c1219)](https://bbzv.de5.net)
+[![博客](https://img.shields.io/badge/%E5%8D%9A%E5%AE%A2-serenmoon.xyz-a2557a?style=flat-square&labelColor=1c1219)](https://serenmoon.xyz)
 [![X](https://img.shields.io/badge/X-@Bbzv0186-a2557a?style=flat-square&labelColor=1c1219)](https://x.com/Bbzv0186)
 [![Followers](https://img.shields.io/github/followers/serenmoon?style=flat-square&color=a2557a&labelColor=1c1219&label=Followers)](https://github.com/serenmoon)
 
@@ -65,7 +65,7 @@
 
 ## 联系
 
-- 博客：[bbzv.de5.net](https://bbzv.de5.net)
+- 博客：[serenmoon.xyz](https://serenmoon.xyz)
 - X：[@Bbzv0186](https://x.com/Bbzv0186)
 - Issue / Discussion 都欢迎，能帮上的我尽量回
 
