@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="serenmoon">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#120e14"/>
+      <stop offset="50%" stop-color="#1a1119"/>
+      <stop offset="100%" stop-color="#241424"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f6eaf1"/>
+      <stop offset="55%" stop-color="#e3a6c0"/>
+      <stop offset="100%" stop-color="#a2557a"/>
+    </linearGradient>
+    <linearGradient id="moonFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbeef5"/>
+      <stop offset="100%" stop-color="#e3a6c0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="82%" cy="14%" r="58%">
+      <stop offset="0%" stop-color="#a2557a" stop-opacity="0.50"/>
+      <stop offset="100%" stop-color="#a2557a" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="moonMask">
+      <circle cx="980" cy="118" r="86" fill="#fff"/>
+      <circle cx="926" cy="94" r="76" fill="#000"/>
+    </mask>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#glow)"/>
+
+  <g fill="#e3a6c0">
+    <circle cx="300" cy="58" r="2.2" opacity="0.75">
+      <animate attributeName="opacity" values="0.75;0.15;0.75" dur="4.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="470" cy="96" r="1.6" opacity="0.55">
+      <animate attributeName="opacity" values="0.55;0.10;0.55" dur="6.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="690" cy="52" r="2.6" opacity="0.65">
+      <animate attributeName="opacity" values="0.65;0.12;0.65" dur="5.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="840" cy="150" r="1.8" opacity="0.5">
+      <animate attributeName="opacity" values="0.50;0.08;0.50" dur="7.1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1090" cy="228" r="2.4" opacity="0.7">
+      <animate attributeName="opacity" values="0.70;0.14;0.70" dur="5.9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1130" cy="70" r="1.5" opacity="0.45">
+      <animate attributeName="opacity" values="0.45;0.06;0.45" dur="8.0s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="620" cy="246" r="1.9" opacity="0.45">
+      <animate attributeName="opacity" values="0.45;0.09;0.45" dur="6.6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <circle cx="980" cy="118" r="86" fill="url(#moonFill)" opacity="0.9" mask="url(#moonMask)"/>
+
+  <text x="78" y="146" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif"
+        font-size="66" font-weight="700" letter-spacing="1.5" fill="url(#accent)">serenmoon</text>
+  <text x="82" y="192" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif"
+        font-size="23" letter-spacing="3" fill="#c8b2c0">柠夏 · 学生 · 折腾电脑 · 二次元</text>
+
+  <line x1="82" y1="222" x2="382" y2="222" stroke="#a2557a" stroke-width="2" stroke-opacity="0.45"/>
+  <text x="82" y="256" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif"
+        font-size="17" letter-spacing="1.5" fill="#8b7684">algorithms · security · linux · open source · ai agents</text>
+</svg>
