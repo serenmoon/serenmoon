@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="186" viewBox="0 0 495 186" role="img">
+<rect x="0.5" y="0.5" width="494" height="185" rx="10" fill="#fdf8fb" stroke="#ecd9e6" stroke-width="1"/>
+<text x="22" y="34" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#a2557a" text-anchor="start">Top Languages</text>
+<line x1="22" y1="48" x2="473" y2="48" stroke="#ecd9e6" stroke-width="1"/>
+<text x="22" y="72" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="500" fill="#3d2a35" text-anchor="start">Python</text>
+<text x="473" y="72" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#6f5f68" text-anchor="end">87.8%</text>
+<rect x="22" y="80" width="451" height="5" rx="2.5" fill="#e8c9db"/>
+<rect x="22" y="80" width="396.2" height="5" rx="2.5" fill="#d79cb8"/>
+<text x="22" y="105" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="500" fill="#3d2a35" text-anchor="start">Vue</text>
+<text x="473" y="105" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#6f5f68" text-anchor="end">9.3%</text>
+<rect x="22" y="113" width="451" height="5" rx="2.5" fill="#e8c9db"/>
+<rect x="22" y="113" width="42.1" height="5" rx="2.5" fill="#d79cb8"/>
+<text x="22" y="138" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="500" fill="#3d2a35" text-anchor="start">TypeScript</text>
+<text x="473" y="138" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#6f5f68" text-anchor="end">2.6%</text>
+<rect x="22" y="146" width="451" height="5" rx="2.5" fill="#e8c9db"/>
+<rect x="22" y="146" width="11.7" height="5" rx="2.5" fill="#b96d93"/>
+</svg>

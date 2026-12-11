@@ -47,8 +47,16 @@
 
 <div align="center">
 
-<img src="./assets/stats.svg" alt="GitHub 统计" height="186" />
-<img src="./assets/langs.svg" alt="常用语言" height="186" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg">
+  <img src="./assets/stats.svg" alt="GitHub 统计" height="186" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/langs.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/langs-light.svg">
+  <img src="./assets/langs.svg" alt="常用语言" height="186" />
+</picture>
 
 </div>
 
