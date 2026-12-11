@@ -23,17 +23,6 @@
 
 ## 在做
 
-<div align="center">
-
-<a href="https://github.com/serenmoon/iris-brain">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=serenmoon&repo=iris-brain&bg_color=1c1219&title_color=e3a6c0&icon_color=a2557a&text_color=c9d1d9&hide_border=true" alt="iris-brain" height="150" />
-</a>
-<a href="https://github.com/serenmoon/ChartSmith">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=serenmoon&repo=ChartSmith&bg_color=1c1219&title_color=e3a6c0&icon_color=a2557a&text_color=c9d1d9&hide_border=true" alt="ChartSmith" height="150" />
-</a>
-
-</div>
-
 | 项目 | 一句话 |
 |---|---|
 | **[iris-brain](https://github.com/serenmoon/iris-brain)** | 以大脑为模型组织的智能陪伴插件：分层记忆、情绪中枢、知识层、主动回复与人格自学习 |
@@ -58,10 +47,12 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=serenmoon&show_icons=true&rank_icon=github&include_all_commits=true&count_private=true&bg_color=1c1219&title_color=e3a6c0&icon_color=a2557a&text_color=c9d1d9&hide_border=true" alt="GitHub 统计" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=serenmoon&layout=compact&langs_count=6&hide=html,css&bg_color=1c1219&title_color=e3a6c0&text_color=c9d1d9&hide_border=true" alt="常用语言" height="165" />
+<img src="./assets/stats.svg" alt="GitHub 统计" height="186" />
+<img src="./assets/langs.svg" alt="常用语言" height="186" />
 
 </div>
+
+<sub>数据由仓库内的 GitHub Action 每天生成一次，不依赖任何公共实例。</sub>
 
 ## 联系
 
