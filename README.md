@@ -19,13 +19,13 @@
 - 二次元爱好者，偶尔去尝试一些新鲜玩意儿
 - 目前主要在写 AstrBot 插件：分层记忆、人格演化、结构化渲染
 
-> 从哪来就回哪去，活着的时候先把根扎下去。
+> 生如夏花之绚烂，死如秋叶之静美。
 
 ## 在做
 
 | 项目 | 一句话 |
 |---|---|
-| **[iris-brain](https://github.com/serenmoon/iris-brain)** | 以大脑为模型组织的智能陪伴插件：分层记忆、情绪中枢、知识层、主动回复与人格自学习 |
+| **[iris-brain](https://github.com/serenmoon/Cerebra)** | 以大脑为模型组织的智能陪伴插件：分层记忆、情绪中枢、知识层、主动回复与人格自学习 |
 | **[ChartSmith](https://github.com/serenmoon/ChartSmith)** | 把流程 / 架构 / 调用链画成排版好的图片，Pillow 本地渲染，零额外依赖 |
 
 ## 技术栈
