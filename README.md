@@ -1,10 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-  <img src="./assets/banner.svg" alt="serenmoon — 柠夏，学生，折腾电脑与二次元" width="100%">
-</picture>
+<img src="./assets/banner.jpg" alt="serenmoon — 柠夏，学生，折腾电脑与二次元" width="100%">
 
 [![博客](https://img.shields.io/badge/%E5%8D%9A%E5%AE%A2-serenmoon.xyz-a2557a?style=flat-square&labelColor=1c1219)](https://serenmoon.xyz)
 [![X](https://img.shields.io/badge/X-@Bbzv0186-a2557a?style=flat-square&labelColor=1c1219)](https://x.com/Bbzv0186)
