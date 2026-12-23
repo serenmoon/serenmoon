@@ -25,7 +25,7 @@
 
 | 项目 | 一句话 |
 |---|---|
-| **[iris-brain](https://github.com/serenmoon/Cerebra)** | 以大脑为模型组织的智能陪伴插件：分层记忆、情绪中枢、知识层、主动回复与人格自学习 |
+| **[Cerebra](https://github.com/serenmoon/Cerebra)** | 以大脑为模型组织的智能陪伴插件：分层记忆、情绪中枢、知识层、主动回复与人格自学习 |
 | **[ChartSmith](https://github.com/serenmoon/ChartSmith)** | 把流程 / 架构 / 调用链画成排版好的图片，Pillow 本地渲染，零额外依赖 |
 
 ## 技术栈
